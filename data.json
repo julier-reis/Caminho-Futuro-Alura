@@ -1,0 +1,162 @@
+[
+    {
+        "nome": "Roma",
+        "descriçao": "Roma è Bella!",
+        "link": "https://www.melhoresdestinos.com.br/roma-pontos-turisticos.html"
+    },
+    {
+        "nome": "Règgio Calabria",
+        "descriçao": "Una gradita sorpresa!",
+        "link": "https://www.viajandoparaacalabria.com/visitar-reggio-calabria/"
+    },
+    {
+        "nome": "Veneza",
+        "descriçao": "La città dei sogni!",
+        "link": "https://www.melhoresdestinos.com.br/o-que-fazer-em-veneza.html"
+    },
+    {
+        "nome": "Murano",
+        "descriçao": "L'isola del vetro fatto a mano.",
+        "link": "https://www.melhoresdestinos.com.br/murano-burano-torcello-veneza.html"
+    },
+    {
+        "nome": "Burano",
+        "descriçao": "L'isola delle case colorate e del pizzo.",
+        "link": "https://www.melhoresdestinos.com.br/murano-burano-torcello-veneza.html"
+    },
+    {
+        "nome": "Florença",
+        "descriçao": "Una città stimolante!",
+        "link": "https://www.melhoresdestinos.com.br/o-que-fazer-em-florenca.html"
+    },
+    {
+        "nome": "Nápoles",
+        "descriçao": "La città vivace!",
+        "link": "https://www.melhoresdestinos.com.br/o-que-fazer-em-napoles.html"
+    },
+    {
+        "nome": "Pompéia",
+        "descriçao": "La città romana congelata nel tempo.",
+        "link": "https://www.melhoresdestinos.com.br/pompeia-italia.html"
+    },
+    {
+        "nome": "Cinque Terre",
+        "descriçao": "Cinque borghi colorati a picco sul mare.",
+        "link": "https://www.melhoresdestinos.com.br/cinque-terre.html"
+    },
+    {
+        "nome": "Piazza Armerina",
+        "descriçao": "La città dei mosaici romani.",
+        "link": "https://descobrindoasicilia.com/piazza-armerina-e-a-villa-romana-del-casale/"
+    },
+    {
+        "nome": "La Spezia",
+        "descriçao": "La porta per le Cinque Terre.",
+        "link": "https://mulhercasadaviaja.com/o-que-fazer-em-la-spezia-italia/"
+    },
+    {
+        "nome": "Laterza",
+        "descriçao": "La città della gravina.",
+        "link": "https://www.viaggiareinpuglia.it/it/localita/306/laterza"
+    },
+    {
+        "nome": "Matera",
+        "descriçao": "La città dei Sassi.",
+        "link": "https://www.viajenaviagem.com/destino/matera/"
+    },
+    {
+        "nome": "Caltagirone",
+        "descriçao": "La città della ceramica e della Scalinata.",
+        "link": "https://descobrindoasicilia.com/caltagirone-cidade-da-ceramica/"
+    },
+    {
+        "nome": "Ortigia",
+        "descriçao": "L'isola che custodisce il centro storico di Siracusa.",
+        "link": "https://descobrindoasicilia.com/ortigia-siracusa-o-que-fazer/"
+    },
+    {
+        "nome": "Catania",
+        "descriçao": "La vivace città portuale ai piedi dell'Etna.",
+        "link": "https://www.civitatis.com/br/catania/"
+    },
+    {
+        "nome": "Pisa",
+        "descriçao": "La città della famosa Torre Pendente.",
+        "link": "https://www.melhoresdestinos.com.br/pisa-italia.html"
+    },
+    {
+        "nome": "Enna",
+        "descriçao": "Il belvedere della Sicilia.",
+        "link": "https://descobrindoasicilia.com/enna-o-umbigo-da-sicilia/"
+    },
+    {
+        "nome": "Lanciano",
+        "descriçao": "Lanciano, città d'arte e del miracolo eucaristico.",
+        "link": "https://romaemportugues.com.br/o-milagre-eucaristico-de-lanciano/"
+    },
+    {
+        "nome": "Vasto",
+        "descriçao": "Vasto, affacciata sul mare Adriatico con il suo incantevole golfo.",
+        "link": "https://discoverabruzzoitaly.com/vasto-italy-travel-guide/"
+    },
+    {
+        "nome": "Messina",
+        "descriçao": "Messina, la porta della Sicilia con il suo imponente stretto.",
+        "link": "https://descobrindoasicilia.com/o-que-fazer-em-messina/"
+    },
+    {
+        "nome": "Palermo",
+        "descriçao": "Palermo, un tesoro di arte e storia nel cuore del Mediterraneo.",
+        "link": "https://www.viajaquepassa.com.br/palermo-sicilia-italia/"
+    },
+    {
+        "nome": "Etna",
+        "descriçao": "L'Etna, il vulcano attivo più alto d'Europa, maestoso e temibile.",
+        "link": "https://www.viajaquepassa.com.br/vulcao-etna-sicilia-italia/"
+    },
+    {
+        "nome": "Siracusa",
+        "descriçao": "Siracusa, un viaggio nella storia antica con il suo parco archeologico.",
+        "link": "https://descobrindoasicilia.com/siracusa-o-que-fazer/"
+    },
+    {
+        "nome": "Milão",
+        "descriçao": "Milano, capitale della moda e del design.",
+        "link": "https://www.google.com/search?q=Milão"
+    },
+    {
+        "nome": "Siena",
+        "descriçao": "Siena, la città del Palio e delle contrade.",
+        "link": "https://www.google.com/search?q=Siena"
+    },
+    {
+        "nome": "Verona",
+        "descriçao": "Verona, la città di Romeo e Giulietta.",
+        "link": "https://www.google.com/search?q=Verona"
+    },
+    {
+        "nome": "Bolonha",
+        "descriçao": "Bologna, la dotta, la grassa, la rossa.",
+        "link": "https://www.google.com/search?q=Bolonha"
+    },
+    {
+        "nome": "Turim",
+        "descriçao": "Torino, la prima capitale d'Italia.",
+        "link": "https://www.google.com/search?q=Turim"
+    },
+    {
+        "nome": "Gênova",
+        "descriçao": "Genova, la Superba, regina dei mari.",
+        "link": "https://www.google.com/search?q=Gênova"
+    },
+    {
+        "nome": "Pádua",
+        "descriçao": "Padova, la città di Sant'Antonio e degli affreschi di Giotto.",
+        "link": "https://www.google.com/search?q=Pádua"
+    },
+    {
+        "nome": "Bari",
+        "descriçao": "Bari, la porta d'Oriente.",
+        "link": "https://www.google.com/search?q=Bari"
+    }
+]
